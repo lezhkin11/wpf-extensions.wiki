@@ -1,6 +1,11 @@
-#### Examples
-![](https://github.com/lezhkin11/wpf-extensions/tree/master/docs/column_without_custom_sorting.gif)
-#### Usage 
+### Examples
+
+Without Custom Sorting     |  Custom Sorting
+:-------------------------:|:-------------------------:
+![no custom sorting](https://raw.githubusercontent.com/lezhkin11/wpf-extensions/master/docs/column_without_custom_sorting.gif)  |  ![custom sorting](https://raw.githubusercontent.com/lezhkin11/wpf-extensions/master/docs/column_custom_sorting_str_logical_comparer.gif)
+
+
+### Usage 
 1) Enable custom sorting for DataGrid by `UseCustomSort`
 2) Set `CustomSorter` or `CustomSorterType` for columns you want apply custom sorting.
    - Sorter must implement `IComparer`
@@ -15,7 +20,7 @@
 </DataGrid>
 ```
 
-#### Supports Nested Properties
+### Supports Nested Properties
 
 ```xml
 <DataGrid attached:DataGridHelpers.UseCustomSort="True" ItemsSource="{Binding Items}" AutoGenerateColumns="False">
