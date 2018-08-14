@@ -5,7 +5,7 @@
    - Sorter must have default constructor in order to use `CustomSorterType`
 
 ```xml
-<DataGrid attached:DataGridHelpers.UseCustomSort="True" ItemsSource="{Binding Items}" >
+<DataGrid attached:DataGridHelpers.UseCustomSort="True" ItemsSource="{Binding Items}" AutoGenerateColumns="False">
     <DataGrid.Columns>
         <DataGridTextColumn attached:DataGridHelpers.CustomSorterType="{x:Type comparers:StrLogicalComparer}" Binding="{Binding CodeText}" Header="Code"  />
         <DataGridTextColumn Header="Number" Binding="{Binding Number}" />
@@ -16,7 +16,7 @@
 #### Supports Nested Properties
 
 ```xml
-<DataGrid attached:DataGridHelpers.UseCustomSort="True" ItemsSource="{Binding Items}">
+<DataGrid attached:DataGridHelpers.UseCustomSort="True" ItemsSource="{Binding Items}" AutoGenerateColumns="False">
     <DataGrid.Columns>
         <DataGridTextColumn Binding="{Binding Item.Item1.Item2.TextNumber}" Header="Code" 
                             attached:DataGridHelpers.CustomSorterType="{x:Type comparers:StrLogicalComparer}" />
