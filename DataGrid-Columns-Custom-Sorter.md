@@ -1,3 +1,8 @@
+#### Examples
+<div>
+<img alt="no custom sorting" src="https://github.com/lezhkin11/wpf-extensions/tree/master/docs/column_without_custom_sorting.gif">
+</div>
+
 #### Usage 
 1) Enable custom sorting for DataGrid by `UseCustomSort`
 2) Set `CustomSorter` or `CustomSorterType` for columns you want apply custom sorting.
