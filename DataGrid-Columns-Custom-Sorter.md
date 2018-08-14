@@ -18,8 +18,8 @@
 ```xml
 <DataGrid attached:DataGridHelpers.UseCustomSort="True" ItemsSource="{Binding Items}">
     <DataGrid.Columns>
-        <DataGridTextColumn attached:DataGridHelpers.CustomSorterType="{x:Type comparers:StrLogicalComparer}"
-                            Binding="{Binding Item.Item1.Item2.TextNumber}" Header="Code"  />
+        <DataGridTextColumn Binding="{Binding Item.Item1.Item2.TextNumber}" Header="Code" 
+                            attached:DataGridHelpers.CustomSorterType="{x:Type comparers:StrLogicalComparer}" />
     </DataGrid.Columns>
 </DataGrid>
 ```
