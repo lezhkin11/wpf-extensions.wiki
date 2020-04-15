@@ -2,7 +2,7 @@
 
 Without Custom Sorting     |  Custom Sorting
 :-------------------------:|:-------------------------:
-![no custom sorting](https://raw.githubusercontent.com/lezhkin11/wpf-extensions/master/docs/column_without_custom_sorting.gif)  |  ![custom sorting](https://raw.githubusercontent.com/lezhkin11/wpf-extensions/master/docs/column_custom_sorting_str_logical_comparer.gif)
+![no custom sorting](https://raw.githubusercontent.com/lezhkin11/wpf-extensions/master/docs/column_without_custom_sorting.png)  |  ![custom sorting](https://raw.githubusercontent.com/lezhkin11/wpf-extensions/master/docs/column_custom_sorting_str_logical_comparer.png)
 
 
 ### Usage 
